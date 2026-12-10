@@ -1,0 +1,6 @@
+{
+  "name": "Audit Working Paper Pro",
+  "description": "Browser-based audit checklist workbench that generates professional Word (.docx) working papers with executive infographic charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
